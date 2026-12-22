@@ -1,0 +1,1284 @@
+{
+  "version": 1,
+  "updated": "2026-12-22",
+  "aids": [
+    {
+      "id": "kad_oku",
+      "name": "OKU card",
+      "officialName": "Kad OKU",
+      "agency": "JKM",
+      "kind": "card",
+      "amount": 0,
+      "amountLabel": "Free",
+      "summary": "The first step. Most benefits here need this card.",
+      "group": "",
+      "rules": {
+        "noCardOnly": true
+      },
+      "qualifies": [
+        "Malaysian citizen living in Malaysia",
+        "Has a disability in one of 7 categories: hearing, vision, speech, physical, learning, mental or multiple"
+      ],
+      "documents": [
+        "MyKad, MyKid or birth certificate",
+        "Registration form (BPPOKU) completed and certified by a doctor",
+        "Passport-size photo, if using MyKid or birth certificate"
+      ],
+      "howTo": [
+        "Start your application at MyDaftarOKU, or get the BPPOKU form from a JKM office.",
+        "Have a government or private doctor complete the medical section.",
+        "Hand the form and documents to your district JKM office."
+      ],
+      "applyUrl": "https://oku.jkm.gov.my/myDaftarOku",
+      "phone": "15999",
+      "sourceName": "JKM questions and answers",
+      "sourceUrl": "https://www.jkm.gov.my/en/contact-us/frequently-ask-questions",
+      "lastChecked": "2026-12-22",
+      "notes": [
+        "If you registered before 2011, you need to register again to get OKU aid."
+      ],
+      "confirm": [],
+      "upcoming": null
+    },
+    {
+      "id": "epoku",
+      "name": "Working OKU allowance",
+      "officialName": "Elaun Pekerja OKU (EPOKU)",
+      "agency": "JKM",
+      "kind": "monthly",
+      "amount": 450,
+      "amountLabel": "RM450 a month",
+      "summary": "Monthly allowance for OKU who are working, including the self-employed.",
+      "group": "jkm",
+      "rules": {
+        "needsCard": true,
+        "slipOk": true,
+        "minAge": 16,
+        "situations": [
+          "working"
+        ],
+        "minIncome": 100,
+        "maxIncome": 1700
+      },
+      "qualifies": [
+        "Malaysian citizen living and working in Malaysia",
+        "16 or older, and not a student",
+        "Total monthly income between RM100 and RM1,700, counting salary, overtime, rent, pension, zakat and donations"
+      ],
+      "documents": [
+        "MyKad copy",
+        "OKU card, or the temporary registration slip",
+        "Income letter or payslip from your employer",
+        "If self-employed: income declaration from a Penghulu or community leader, or a Commissioner for Oaths",
+        "One utility bill, to confirm your address",
+        "Latest bank statement"
+      ],
+      "howTo": [
+        "Apply online at eBantuan JKM, or visit your district JKM office (Pejabat Kebajikan Masyarakat Daerah).",
+        "A JKM officer may visit or call to check your situation.",
+        "Need help? Call Talian Kasih 15999, free, 24 hours."
+      ],
+      "applyUrl": "https://ebantuanjkm.jkm.gov.my",
+      "phone": "15999",
+      "sourceName": "JKM monthly aid page (updated 7 Dec 2026)",
+      "sourceUrl": "https://www.jkm.gov.my/bm/bantuan-kebajikan/bantuan-bulanan",
+      "lastChecked": "2026-12-22",
+      "notes": [
+        "One person can only get one JKM monthly aid at a time.",
+        "If your income goes up and down, JKM can use the average of at least 3 months."
+      ],
+      "confirm": [],
+      "upcoming": {
+        "text": "Budget 2027 raises the income limit to RM2,000. JKM had not announced a start date when we checked.",
+        "maxIncome": 2000
+      }
+    },
+    {
+      "id": "btb",
+      "name": "Unable to work aid",
+      "officialName": "Bantuan OKU Tidak Berupaya Bekerja (BTB)",
+      "agency": "JKM",
+      "kind": "monthly",
+      "amount": 300,
+      "amountLabel": "RM300 a month",
+      "summary": "Monthly aid for OKU who cannot work.",
+      "group": "jkm",
+      "rules": {
+        "needsCard": true,
+        "slipOk": true,
+        "minAge": 16,
+        "maxAge": 59,
+        "situations": [
+          "unable"
+        ],
+        "lowIncome": true,
+        "notExtras": [
+          "ppdk"
+        ]
+      },
+      "qualifies": [
+        "Malaysian citizen living in Malaysia",
+        "Aged 16 to 59",
+        "Unable to work, confirmed by a doctor (a psychiatrist for mental disability)",
+        "Own income below the hardcore poverty line per person",
+        "Not in a PPDK programme or a JKM institution"
+      ],
+      "documents": [
+        "MyKad copy",
+        "OKU card, or the temporary registration slip",
+        "Doctor's letter confirming you are unable to work",
+        "Proof of any income, such as pension, PERKESO or Baitulmal",
+        "One utility bill, to confirm your address",
+        "Latest bank statement"
+      ],
+      "howTo": [
+        "Apply online at eBantuan JKM, or visit your district JKM office (Pejabat Kebajikan Masyarakat Daerah).",
+        "A JKM officer may visit or call to check your situation.",
+        "Need help? Call Talian Kasih 15999, free, 24 hours."
+      ],
+      "applyUrl": "https://ebantuanjkm.jkm.gov.my",
+      "phone": "15999",
+      "sourceName": "JKM monthly aid page (updated 7 Dec 2026)",
+      "sourceUrl": "https://www.jkm.gov.my/bm/bantuan-kebajikan/bantuan-bulanan",
+      "lastChecked": "2026-12-22",
+      "notes": [
+        "One person can only get one JKM monthly aid at a time.",
+        "Only the applicant's own income counts, not the household's.",
+        "A workplace you cannot access can count as a reason you are unable to work."
+      ],
+      "confirm": [],
+      "upcoming": null
+    },
+    {
+      "id": "bpt",
+      "name": "Bedridden care aid",
+      "officialName": "Bantuan Penjagaan OKU / Pesakit Kronik Terlantar (BPT)",
+      "agency": "JKM",
+      "kind": "monthly",
+      "amount": 500,
+      "amountLabel": "RM500 a month",
+      "summary": "For the family member caring for a bedridden OKU or bedridden chronic patient.",
+      "group": "jkm",
+      "rules": {
+        "extras": [
+          "bedridden"
+        ],
+        "maxHousehold": 5000
+      },
+      "qualifies": [
+        "Malaysian citizen living in Malaysia",
+        "Family carer of someone who is bedridden",
+        "Household income of RM5,000 a month or less",
+        "The person is cared for at home, not in a nursing home"
+      ],
+      "documents": [
+        "Carer's MyKad copy",
+        "MyKad or MyKid of the person being cared for",
+        "MyKad or MyKid of family members in the same home",
+        "Income letter or payslip, or an income declaration if self-employed",
+        "Medical certification from a registered doctor (JKM form Lampiran 5 or similar)",
+        "One utility bill, to confirm your address",
+        "Latest bank statement"
+      ],
+      "howTo": [
+        "Apply online at eBantuan JKM, or visit your district JKM office (Pejabat Kebajikan Masyarakat Daerah).",
+        "A JKM officer may visit or call to check your situation.",
+        "Need help? Call Talian Kasih 15999, free, 24 hours."
+      ],
+      "applyUrl": "https://ebantuanjkm.jkm.gov.my",
+      "phone": "15999",
+      "sourceName": "JKM monthly aid page (updated 7 Dec 2026)",
+      "sourceUrl": "https://www.jkm.gov.my/bm/bantuan-kebajikan/bantuan-bulanan",
+      "lastChecked": "2026-12-22",
+      "notes": [
+        "A carer who works can still qualify if the care does not suffer.",
+        "The person receiving BPT cannot receive any other JKM monthly aid.",
+        "If there is no carer, the aid can be paid in the patient's own name."
+      ],
+      "confirm": [],
+      "upcoming": {
+        "text": "Budget 2027 raises this to RM600 a month. No start date had been announced when we checked."
+      }
+    },
+    {
+      "id": "ppdk",
+      "name": "PPDK trainee allowance",
+      "officialName": "Elaun Pelatih PPDK",
+      "agency": "JKM",
+      "kind": "monthly",
+      "amount": 300,
+      "amountLabel": "RM300 a month",
+      "summary": "For OKU who attend a community rehabilitation centre (PPDK).",
+      "group": "jkm",
+      "rules": {
+        "needsCard": true,
+        "extras": [
+          "ppdk"
+        ]
+      },
+      "qualifies": [
+        "OKU registered with JKM",
+        "Taking part in a PPDK programme"
+      ],
+      "documents": [
+        "Ask your PPDK for the document list"
+      ],
+      "howTo": [
+        "Ask the supervisor at your PPDK. They handle the allowance with JKM."
+      ],
+      "applyUrl": "",
+      "phone": "15999",
+      "sourceName": "JKM list of 70 OKU benefits (July 2026)",
+      "sourceUrl": "https://oku.jkm.gov.my/documents/download/Maklumat_Tambahan_OKU.pdf",
+      "lastChecked": "2026-12-22",
+      "notes": [],
+      "confirm": [
+        "Attendance rules and documents. We only found the amount on JKM's list."
+      ],
+      "upcoming": null
+    },
+    {
+      "id": "embpk",
+      "name": "Special needs student allowance",
+      "officialName": "Elaun Murid Berkeperluan Khas (EMBPK)",
+      "agency": "KPM",
+      "kind": "monthly",
+      "amount": 150,
+      "amountLabel": "RM150 a month",
+      "summary": "For OKU students in government and government-aided schools, from preschool to Form 6.",
+      "group": "",
+      "rules": {
+        "needsCard": true,
+        "situations": [
+          "school"
+        ]
+      },
+      "qualifies": [
+        "Malaysian citizen",
+        "Has an OKU card",
+        "Studies at a government or government-aided school, vocational college or matriculation college",
+        "Not receiving another scholarship"
+      ],
+      "documents": [
+        "Student's MyKid or MyKad copy",
+        "OKU card copy",
+        "Student's bank account details"
+      ],
+      "howTo": [
+        "Ask the school's special education teacher or office. The school applies for you."
+      ],
+      "applyUrl": "",
+      "phone": "",
+      "sourceName": "Ministry of Education (KPM)",
+      "sourceUrl": "https://www.moe.gov.my/elaun-murid-berkeperluan-khas-embpk",
+      "lastChecked": "2026-12-22",
+      "notes": [],
+      "confirm": [
+        "The exact documents. Each school may ask for slightly different ones."
+      ],
+      "upcoming": {
+        "text": "Budget 2027 raises this to RM200 a month. Ask the school when it starts."
+      }
+    },
+    {
+      "id": "bkoku",
+      "name": "College and university aid",
+      "officialName": "Bantuan Kewangan OKU (BKOKU)",
+      "agency": "KPT",
+      "kind": "semester",
+      "amount": 0,
+      "amountLabel": "RM3,100 a semester",
+      "summary": "For OKU students in higher education. Family income does not matter.",
+      "group": "",
+      "rules": {
+        "needsCard": true,
+        "situations": [
+          "college"
+        ]
+      },
+      "qualifies": [
+        "Malaysian citizen with an OKU card",
+        "Studying at a public or private university, polytechnic or community college under KPT",
+        "Course recognised by the Malaysian Qualifications Agency (MQA)",
+        "Not receiving another scholarship or on paid study leave"
+      ],
+      "documents": [
+        "MyKad copy",
+        "OKU card copy",
+        "Offer letter or proof of enrolment",
+        "Fee documents",
+        "Bank account details in the student's name"
+      ],
+      "howTo": [
+        "Apply through the SisPO system when applications open.",
+        "Your university's OKU unit can help you with the form."
+      ],
+      "applyUrl": "https://bkoku.mohe.gov.my/",
+      "phone": "",
+      "sourceName": "JKM list of 70 OKU benefits (July 2026)",
+      "sourceUrl": "https://oku.jkm.gov.my/documents/download/Maklumat_Tambahan_OKU.pdf",
+      "lastChecked": "2026-12-22",
+      "notes": [
+        "Applications only open at certain times. Check SisPO for the next dates."
+      ],
+      "confirm": [
+        "Whether RM3,100 is paid every semester. JKM's list gives the amount but not how often."
+      ],
+      "upcoming": null
+    },
+    {
+      "id": "bat",
+      "name": "Wheelchair, hearing aid and other devices",
+      "officialName": "Bantuan Alat Tiruan / Alat Sokongan",
+      "agency": "JKM",
+      "kind": "once",
+      "amount": 0,
+      "amountLabel": "Up to RM20,000",
+      "summary": "Helps pay for artificial limbs, wheelchairs, hearing aids, special glasses and similar devices.",
+      "group": "",
+      "rules": {
+        "extras": [
+          "device"
+        ],
+        "alwaysCheck": true
+      },
+      "qualifies": [
+        "Malaysian citizen living in Malaysia",
+        "Household income below the poverty line, or a case JKM approves",
+        "Device recommended by a doctor or JKM officer"
+      ],
+      "documents": [
+        "MyKad copy",
+        "OKU card or slip, if you have one",
+        "Doctor's recommendation",
+        "Price quotation for the device",
+        "Proof of income"
+      ],
+      "howTo": [
+        "Apply online at eBantuan JKM, or visit your district JKM office (Pejabat Kebajikan Masyarakat Daerah).",
+        "A JKM officer may visit or call to check your situation.",
+        "Need help? Call Talian Kasih 15999, free, 24 hours."
+      ],
+      "applyUrl": "https://ebantuanjkm.jkm.gov.my",
+      "phone": "15999",
+      "sourceName": "JKM list of 70 OKU benefits (July 2026)",
+      "sourceUrl": "https://oku.jkm.gov.my/documents/download/Maklumat_Tambahan_OKU.pdf",
+      "lastChecked": "2026-12-22",
+      "notes": [
+        "Paid at the actual price of the device, up to the limit.",
+        "People who already get EPOKU can apply for this too."
+      ],
+      "confirm": [],
+      "upcoming": null
+    },
+    {
+      "id": "autism",
+      "name": "Autism learning fee subsidy",
+      "officialName": "Subsidi Yuran Pembelajaran Autisme",
+      "agency": "JKM",
+      "kind": "once",
+      "amount": 0,
+      "amountLabel": "RM1,000 once",
+      "summary": "One-off help with fees for autistic children at therapy or early intervention centres.",
+      "group": "",
+      "rules": {
+        "needsCard": true,
+        "extras": [
+          "autism"
+        ],
+        "maxAge": 18,
+        "alwaysCheck": true
+      },
+      "qualifies": [
+        "Autistic child",
+        "Attends a therapy or early intervention centre"
+      ],
+      "documents": [
+        "Ask JKM for the current document list"
+      ],
+      "howTo": [
+        "Apply online at eBantuan JKM, or visit your district JKM office (Pejabat Kebajikan Masyarakat Daerah).",
+        "A JKM officer may visit or call to check your situation.",
+        "Need help? Call Talian Kasih 15999, free, 24 hours."
+      ],
+      "applyUrl": "https://ebantuanjkm.jkm.gov.my",
+      "phone": "15999",
+      "sourceName": "JKM list of 70 OKU benefits (July 2026)",
+      "sourceUrl": "https://oku.jkm.gov.my/documents/download/Maklumat_Tambahan_OKU.pdf",
+      "lastChecked": "2026-12-22",
+      "notes": [],
+      "confirm": [
+        "Age limit, income limit and which centres count. JKM's list only gives the amount."
+      ],
+      "upcoming": null
+    },
+    {
+      "id": "business",
+      "name": "Business capital",
+      "officialName": "Bantuan modal perniagaan (2YEP)",
+      "agency": "JKM",
+      "kind": "once",
+      "amount": 0,
+      "amountLabel": "RM5,000",
+      "summary": "Start-up money for OKU who want to run a small business.",
+      "group": "",
+      "rules": {
+        "extras": [
+          "business"
+        ],
+        "minAge": 18,
+        "alwaysCheck": true
+      },
+      "qualifies": [
+        "Has the interest, skill and potential to run a business",
+        "Falls within JKM's target group"
+      ],
+      "documents": [
+        "Ask JKM for the current document list"
+      ],
+      "howTo": [
+        "Apply online at eBantuan JKM, or visit your district JKM office (Pejabat Kebajikan Masyarakat Daerah).",
+        "A JKM officer may visit or call to check your situation.",
+        "Need help? Call Talian Kasih 15999, free, 24 hours."
+      ],
+      "applyUrl": "https://ebantuanjkm.jkm.gov.my",
+      "phone": "15999",
+      "sourceName": "JKM list of 70 OKU benefits (July 2026)",
+      "sourceUrl": "https://oku.jkm.gov.my/documents/download/Maklumat_Tambahan_OKU.pdf",
+      "lastChecked": "2026-12-22",
+      "notes": [],
+      "confirm": [
+        "Full conditions. Some older pages still list this as a RM2,700 launching grant (Geran Pelancaran)."
+      ],
+      "upcoming": null
+    },
+    {
+      "id": "ssm",
+      "name": "Free business registration",
+      "officialName": "Pengecualian fi pendaftaran SSM",
+      "agency": "SSM",
+      "kind": "waiver",
+      "amount": 0,
+      "amountLabel": "Free",
+      "summary": "No registration or renewal fee for a business owned by an OKU.",
+      "group": "",
+      "rules": {
+        "needsCard": true,
+        "extras": [
+          "business"
+        ],
+        "minAge": 18
+      },
+      "qualifies": [
+        "Malaysian citizen aged 18 or older",
+        "OKU registered with JKM",
+        "Sole proprietorship or partnership owned by an OKU",
+        "Has not used this SSM scheme before"
+      ],
+      "documents": [
+        "MyKad copy, front and back",
+        "OKU card copy"
+      ],
+      "howTo": [
+        "Register as a user on SSM's Ezbiz Online.",
+        "Apply for the OKU scheme and attach your documents."
+      ],
+      "applyUrl": "https://manfaat.mof.gov.my/individu/gcr",
+      "phone": "",
+      "sourceName": "Ministry of Finance benefits portal",
+      "sourceUrl": "https://manfaat.mof.gov.my/individu/gcr",
+      "lastChecked": "2026-12-22",
+      "notes": [],
+      "confirm": [],
+      "upcoming": null
+    },
+    {
+      "id": "tax_self",
+      "name": "Tax relief for you",
+      "officialName": "Pelepasan cukai individu kurang upaya",
+      "agency": "LHDN",
+      "kind": "tax",
+      "amount": 0,
+      "amountLabel": "RM7,000 relief",
+      "summary": "Lowers the income you are taxed on. This is not a cash payment.",
+      "group": "",
+      "rules": {
+        "needsCard": true,
+        "who": "self",
+        "extras": [
+          "tax"
+        ]
+      },
+      "qualifies": [
+        "OKU registered with JKM",
+        "Files income tax in Malaysia"
+      ],
+      "documents": [
+        "OKU card",
+        "Receipts for any support equipment you claim"
+      ],
+      "howTo": [
+        "Claim it in your e-Filing form at MyTax."
+      ],
+      "applyUrl": "https://mytax.hasil.gov.my",
+      "phone": "",
+      "sourceName": "LHDN tax relief guide",
+      "sourceUrl": "https://www.hasil.gov.my/wp-content/uploads/T2026_pelepasan-cukai-tt-2025.pdf",
+      "lastChecked": "2026-12-22",
+      "notes": [
+        "You can also claim up to RM6,000 for basic support equipment."
+      ],
+      "confirm": [],
+      "upcoming": null
+    },
+    {
+      "id": "tax_family",
+      "name": "Tax relief for families",
+      "officialName": "Pelepasan cukai keluarga OKU",
+      "agency": "LHDN",
+      "kind": "tax",
+      "amount": 0,
+      "amountLabel": "RM6,000 to RM16,000",
+      "summary": "For taxpayers with an OKU child or spouse. This is not a cash payment.",
+      "group": "",
+      "rules": {
+        "needsCard": true,
+        "who": "carer",
+        "extras": [
+          "tax"
+        ]
+      },
+      "qualifies": [
+        "OKU child, unmarried: RM8,000",
+        "OKU child 18 or older in full-time higher education: up to RM16,000 in total",
+        "OKU spouse: RM6,000",
+        "Support equipment for yourself, spouse, child or parent: up to RM6,000"
+      ],
+      "documents": [
+        "OKU card of your family member",
+        "Proof of enrolment, for a child in higher education",
+        "Receipts for support equipment"
+      ],
+      "howTo": [
+        "Claim it in your e-Filing form at MyTax."
+      ],
+      "applyUrl": "https://mytax.hasil.gov.my",
+      "phone": "",
+      "sourceName": "LHDN tax relief guide",
+      "sourceUrl": "https://www.hasil.gov.my/wp-content/uploads/T2026_pelepasan-cukai-tt-2025.pdf",
+      "lastChecked": "2026-12-22",
+      "notes": [],
+      "confirm": [],
+      "upcoming": null
+    },
+    {
+      "id": "roadtax",
+      "name": "Road tax exemption",
+      "officialName": "Pengecualian Lesen Kenderaan Motor (LKM)",
+      "agency": "JPJ",
+      "kind": "waiver",
+      "amount": 0,
+      "amountLabel": "No road tax",
+      "summary": "For a vehicle owned by an OKU, or by their parent, guardian or spouse.",
+      "group": "",
+      "rules": {
+        "needsCard": true,
+        "extras": [
+          "vehicle"
+        ],
+        "alwaysCheck": true
+      },
+      "qualifies": [
+        "OKU registered with JKM",
+        "Vehicle in the name of the OKU, or their parent, guardian or spouse"
+      ],
+      "documents": [
+        "MyKad",
+        "OKU card",
+        "Vehicle details"
+      ],
+      "howTo": [
+        "Go to any JPJ office to declare the vehicle and apply."
+      ],
+      "applyUrl": "",
+      "phone": "",
+      "sourceName": "JKM list of 70 OKU benefits (July 2026)",
+      "sourceUrl": "https://oku.jkm.gov.my/documents/download/Maklumat_Tambahan_OKU.pdf",
+      "lastChecked": "2026-12-22",
+      "notes": [],
+      "confirm": [
+        "Which vehicles qualify. Official pages differ on modified and imported vehicles, so ask JPJ first."
+      ],
+      "upcoming": null
+    },
+    {
+      "id": "rapid",
+      "name": "Free Rapid trains and buses",
+      "officialName": "Pas OKU Smile",
+      "agency": "Prasarana",
+      "kind": "waiver",
+      "amount": 0,
+      "amountLabel": "Free rides",
+      "summary": "Free rides on Rapid KL, Rapid Penang and Rapid Kuantan.",
+      "group": "",
+      "rules": {
+        "needsCard": true
+      },
+      "qualifies": [
+        "Malaysian citizen",
+        "OKU registered with JKM"
+      ],
+      "documents": [
+        "Original MyKad",
+        "Original OKU card",
+        "A small card fee in cash (RM5 to RM10)"
+      ],
+      "howTo": [
+        "Rapid KL: go to Pasar Seni bus hub or Conlay MRT station.",
+        "Penang: any Rapid Penang kiosk. Kuantan: Hentian Bandar counter."
+      ],
+      "applyUrl": "https://myrapid.com.my/our-products/oku-smile/",
+      "phone": "",
+      "sourceName": "Prasarana (MyRapid)",
+      "sourceUrl": "https://myrapid.com.my/our-products/oku-smile/",
+      "lastChecked": "2026-12-22",
+      "notes": [
+        "Keep at least RM5 on the card to pass the gate."
+      ],
+      "confirm": [],
+      "upcoming": null
+    },
+    {
+      "id": "hospital",
+      "name": "Free government hospital care",
+      "officialName": "Pengecualian caj rawatan KKM",
+      "agency": "KKM",
+      "kind": "waiver",
+      "amount": 0,
+      "amountLabel": "No charge",
+      "summary": "Outpatient treatment and Class 3 wards at government hospitals.",
+      "group": "",
+      "rules": {
+        "needsCard": true
+      },
+      "qualifies": [
+        "OKU registered with JKM"
+      ],
+      "documents": [
+        "MyKad",
+        "OKU card"
+      ],
+      "howTo": [
+        "Show your OKU card at the registration counter."
+      ],
+      "applyUrl": "",
+      "phone": "",
+      "sourceName": "JKM list of 70 OKU benefits (July 2026)",
+      "sourceUrl": "https://oku.jkm.gov.my/documents/download/Maklumat_Tambahan_OKU.pdf",
+      "lastChecked": "2026-12-22",
+      "notes": [],
+      "confirm": [
+        "Whether a specific treatment or device is covered. Ask at the hospital's payment counter."
+      ],
+      "upcoming": null
+    },
+    {
+      "id": "passport",
+      "name": "Free passport",
+      "officialName": "Pengecualian fi pasport",
+      "agency": "Immigration",
+      "kind": "waiver",
+      "amount": 0,
+      "amountLabel": "No fee",
+      "summary": "No fee for a new passport or a renewal.",
+      "group": "",
+      "rules": {
+        "needsCard": true
+      },
+      "qualifies": [
+        "Malaysian citizen",
+        "OKU registered with JKM"
+      ],
+      "documents": [
+        "MyKad",
+        "OKU card",
+        "Old passport, if renewing"
+      ],
+      "howTo": [
+        "Apply at an Immigration office and show your OKU card."
+      ],
+      "applyUrl": "",
+      "phone": "",
+      "sourceName": "JKM list of 70 OKU benefits (July 2026)",
+      "sourceUrl": "https://oku.jkm.gov.my/documents/download/Maklumat_Tambahan_OKU.pdf",
+      "lastChecked": "2026-12-22",
+      "notes": [],
+      "confirm": [
+        "Whether you can apply online with the exemption."
+      ],
+      "upcoming": null
+    }
+  ],
+  "list": [
+    {
+      "n": 1,
+      "topic": "money",
+      "agency": "JKM",
+      "aid": "epoku",
+      "name": "Working OKU allowance",
+      "text": "RM450 a month if you are working."
+    },
+    {
+      "n": 2,
+      "topic": "money",
+      "agency": "JKM",
+      "aid": "btb",
+      "name": "Unable to work aid",
+      "text": "RM300 a month if you cannot work."
+    },
+    {
+      "n": 3,
+      "topic": "money",
+      "agency": "JKM",
+      "aid": "bpt",
+      "name": "Bedridden care aid",
+      "text": "RM500 a month for the care of a bedridden OKU or chronic patient."
+    },
+    {
+      "n": 4,
+      "topic": "work",
+      "agency": "JKM",
+      "aid": "business",
+      "name": "Business capital",
+      "text": "RM5,000 once, to start a business."
+    },
+    {
+      "n": 5,
+      "topic": "health",
+      "agency": "JKM",
+      "aid": "bat",
+      "name": "Wheelchair, hearing aid and other devices",
+      "text": "Up to RM20,000 for artificial limbs and support devices."
+    },
+    {
+      "n": 6,
+      "topic": "money",
+      "agency": "JKM",
+      "aid": "ppdk",
+      "name": "PPDK trainee allowance",
+      "text": "RM300 a month for people attending a PPDK."
+    },
+    {
+      "n": 7,
+      "topic": "health",
+      "agency": "JKM",
+      "aid": "",
+      "name": "Care and training institutions",
+      "text": "Care, rehabilitation and training at 11 JKM institutions, such as Taman Sinar Harapan."
+    },
+    {
+      "n": 8,
+      "topic": "money",
+      "agency": "JKM",
+      "aid": "autism",
+      "name": "Autism learning fee subsidy",
+      "text": "RM1,000 once for autistic children at therapy or early intervention centres."
+    },
+    {
+      "n": 9,
+      "topic": "study",
+      "agency": "JKM",
+      "aid": "",
+      "name": "OKU nurseries",
+      "text": "Early care and learning for OKU children at 11 listed nurseries."
+    },
+    {
+      "n": 10,
+      "topic": "health",
+      "agency": "JKM",
+      "aid": "",
+      "name": "Autism service centre",
+      "text": "Screening, early detection, intervention and family support in one place."
+    },
+    {
+      "n": 11,
+      "topic": "work",
+      "agency": "JKM",
+      "aid": "",
+      "name": "Job coach",
+      "text": "Someone to support you at work and deal with your employer."
+    },
+    {
+      "n": 12,
+      "topic": "health",
+      "agency": "JKM",
+      "aid": "",
+      "name": "Independent living centres",
+      "text": "Peer counselling, personal assistants and independent living support at 7 centres."
+    },
+    {
+      "n": 13,
+      "topic": "money",
+      "agency": "KPM",
+      "aid": "embpk",
+      "name": "Special needs student allowance",
+      "text": "RM150 a month for OKU students in primary and secondary school."
+    },
+    {
+      "n": 14,
+      "topic": "study",
+      "agency": "KPM",
+      "aid": "",
+      "name": "Extra help for very poor students",
+      "text": "Extra aid for special needs students in extreme poverty, so they stay in school."
+    },
+    {
+      "n": 15,
+      "topic": "study",
+      "agency": "KPM",
+      "aid": "",
+      "name": "Free school food and milk",
+      "text": "For Year 1 to 6 students with an OKU card, except boarders."
+    },
+    {
+      "n": 16,
+      "topic": "study",
+      "agency": "KPM",
+      "aid": "",
+      "name": "School hostel",
+      "text": "Free hostel food and help with transport."
+    },
+    {
+      "n": 17,
+      "topic": "study",
+      "agency": "KPM",
+      "aid": "",
+      "name": "Student assistant",
+      "text": "An assistant for the student's welfare, safety and self-care."
+    },
+    {
+      "n": 18,
+      "topic": "study",
+      "agency": "KPM",
+      "aid": "",
+      "name": "Resource teacher",
+      "text": "A guidance teacher for students with vision problems in regular schools."
+    },
+    {
+      "n": 19,
+      "topic": "health",
+      "agency": "KPM",
+      "aid": "",
+      "name": "School therapy centres (3PK)",
+      "text": "Screening, assessment and therapy for children aged 4 and above."
+    },
+    {
+      "n": 20,
+      "topic": "study",
+      "agency": "KPM",
+      "aid": "",
+      "name": "PERMATA Kurnia",
+      "text": "Early intervention and family guidance for autistic children aged 2 to 6."
+    },
+    {
+      "n": 21,
+      "topic": "study",
+      "agency": "KPM",
+      "aid": "",
+      "name": "Special education",
+      "text": "The right to join a special, integrated or inclusive programme."
+    },
+    {
+      "n": 22,
+      "topic": "study",
+      "agency": "KPM",
+      "aid": "",
+      "name": "Extra exam time",
+      "text": "More time in public exams, with approval from the exam board."
+    },
+    {
+      "n": 23,
+      "topic": "study",
+      "agency": "KPM",
+      "aid": "",
+      "name": "Exam support tools",
+      "text": "Braille, large print, computers, magnifiers, readers or scribes as needed."
+    },
+    {
+      "n": 24,
+      "topic": "money",
+      "agency": "KPT",
+      "aid": "bkoku",
+      "name": "College and university aid",
+      "text": "RM3,100 for OKU students, for all study modes and levels."
+    },
+    {
+      "n": 25,
+      "topic": "study",
+      "agency": "KPT",
+      "aid": "",
+      "name": "Private university discount",
+      "text": "50% off fees at OUM, Wawasan Open University and Asia e-University."
+    },
+    {
+      "n": 26,
+      "topic": "study",
+      "agency": "KPT",
+      "aid": "",
+      "name": "Special university intake",
+      "text": "A separate route into public universities with the minimum requirements."
+    },
+    {
+      "n": 27,
+      "topic": "tax",
+      "agency": "LHDN",
+      "aid": "tax_self",
+      "name": "Tax relief for you",
+      "text": "RM7,000 extra relief for OKU taxpayers."
+    },
+    {
+      "n": 28,
+      "topic": "tax",
+      "agency": "LHDN",
+      "aid": "tax_family",
+      "name": "Tax relief for an OKU child",
+      "text": "RM8,000 relief for an unmarried OKU child."
+    },
+    {
+      "n": 29,
+      "topic": "tax",
+      "agency": "LHDN",
+      "aid": "tax_family",
+      "name": "Tax relief for an OKU child in higher education",
+      "text": "Up to RM16,000 for an OKU child aged 18 or older studying full-time."
+    },
+    {
+      "n": 30,
+      "topic": "tax",
+      "agency": "LHDN",
+      "aid": "",
+      "name": "Tax relief for support equipment",
+      "text": "Up to RM6,000 for devices for yourself, spouse, child or parent."
+    },
+    {
+      "n": 31,
+      "topic": "health",
+      "agency": "KKM",
+      "aid": "hospital",
+      "name": "Free government hospital care",
+      "text": "No charge for outpatient treatment and Class 3 wards."
+    },
+    {
+      "n": 32,
+      "topic": "health",
+      "agency": "KKM",
+      "aid": "",
+      "name": "Free OKU check-up",
+      "text": "A free check to confirm OKU registration, for certain groups."
+    },
+    {
+      "n": 33,
+      "topic": "health",
+      "agency": "KKM",
+      "aid": "",
+      "name": "Free implants and prostheses",
+      "text": "For items on the hospital's purchase list, if there is budget."
+    },
+    {
+      "n": 34,
+      "topic": "health",
+      "agency": "KKM",
+      "aid": "",
+      "name": "Free daycare treatment",
+      "text": "No charge for daycare treatment at KKM facilities."
+    },
+    {
+      "n": 35,
+      "topic": "health",
+      "agency": "KKM",
+      "aid": "",
+      "name": "Treatment at home",
+      "text": "Home physiotherapy or occupational therapy for bedridden OKU."
+    },
+    {
+      "n": 36,
+      "topic": "health",
+      "agency": "KKM",
+      "aid": "",
+      "name": "PDK Ku Sihat and MENTARI",
+      "text": "Health screening at PDK centres, and mental health recovery support at MENTARI."
+    },
+    {
+      "n": 37,
+      "topic": "health",
+      "agency": "KKM",
+      "aid": "",
+      "name": "Emergency help",
+      "text": "Priority help and protection during disasters."
+    },
+    {
+      "n": 38,
+      "topic": "health",
+      "agency": "KKM",
+      "aid": "",
+      "name": "Carer training",
+      "text": "Learn how to care for an OKU family member."
+    },
+    {
+      "n": 39,
+      "topic": "work",
+      "agency": "JPA",
+      "aid": "",
+      "name": "One hour off a day",
+      "text": "For civil servants caring for an OKU child."
+    },
+    {
+      "n": 40,
+      "topic": "work",
+      "agency": "JPA",
+      "aid": "",
+      "name": "Flexible hours and work from home",
+      "text": "For civil servants who are OKU or care for an OKU child."
+    },
+    {
+      "n": 41,
+      "topic": "work",
+      "agency": "JPA",
+      "aid": "",
+      "name": "Time out for treatment",
+      "text": "Civil servants can leave briefly for treatment, therapy or equipment repairs."
+    },
+    {
+      "n": 42,
+      "topic": "health",
+      "agency": "JPA",
+      "aid": "",
+      "name": "Medical device funding",
+      "text": "For civil servants and their OKU children, with no age limit."
+    },
+    {
+      "n": 43,
+      "topic": "money",
+      "agency": "JPA",
+      "aid": "",
+      "name": "Lifetime pension for an OKU child",
+      "text": "For the OKU child of a late civil servant or pensioner, if disabled before age 21."
+    },
+    {
+      "n": 44,
+      "topic": "travel",
+      "agency": "",
+      "aid": "",
+      "name": "Overseas travel insurance",
+      "text": "Private cover, with up to RM300,000 for permanent disability from an accident."
+    },
+    {
+      "n": 45,
+      "topic": "work",
+      "agency": "JPA",
+      "aid": "",
+      "name": "1% of government jobs",
+      "text": "A policy that sets aside public service jobs for OKU."
+    },
+    {
+      "n": 46,
+      "topic": "travel",
+      "agency": "JPJ",
+      "aid": "roadtax",
+      "name": "Road tax exemption",
+      "text": "For a vehicle owned by an OKU, or their parent, guardian or spouse."
+    },
+    {
+      "n": 47,
+      "topic": "travel",
+      "agency": "",
+      "aid": "",
+      "name": "No excise duty on a car",
+      "text": "100% off for OKU drivers with a licence. One vehicle every 5 years."
+    },
+    {
+      "n": 48,
+      "topic": "travel",
+      "agency": "",
+      "aid": "",
+      "name": "Express bus discount",
+      "text": "10% to 50% off, depending on the bus company."
+    },
+    {
+      "n": 49,
+      "topic": "travel",
+      "agency": "",
+      "aid": "",
+      "name": "Half-price stage buses",
+      "text": "50% off, in town or in rural areas."
+    },
+    {
+      "n": 50,
+      "topic": "travel",
+      "agency": "Prasarana, KTM",
+      "aid": "rapid",
+      "name": "Free trains and city buses",
+      "text": "OKU Smile pass for Rapid services, and MyRailLife pass for KTM Komuter."
+    },
+    {
+      "n": 51,
+      "topic": "travel",
+      "agency": "",
+      "aid": "",
+      "name": "OKU parking",
+      "text": "Special bays for drivers with physical disabilities."
+    },
+    {
+      "n": 52,
+      "topic": "travel",
+      "agency": "Malaysia Airlines, Firefly",
+      "aid": "",
+      "name": "Flight discount",
+      "text": "For domestic flights booked by phone or at the ticket office."
+    },
+    {
+      "n": 53,
+      "topic": "life",
+      "agency": "Immigration",
+      "aid": "passport",
+      "name": "Free passport",
+      "text": "No fee for a new passport or a renewal."
+    },
+    {
+      "n": 54,
+      "topic": "life",
+      "agency": "JPN",
+      "aid": "",
+      "name": "Free MyKad replacement",
+      "text": "No fee to replace your MyKad."
+    },
+    {
+      "n": 55,
+      "topic": "work",
+      "agency": "SSM",
+      "aid": "ssm",
+      "name": "Free business registration",
+      "text": "No registration or renewal fee for a business owned by an OKU."
+    },
+    {
+      "n": 56,
+      "topic": "life",
+      "agency": "DBKL",
+      "aid": "",
+      "name": "Low-rent housing in KL",
+      "text": "DBKL homes at a low monthly rent."
+    },
+    {
+      "n": 57,
+      "topic": "life",
+      "agency": "",
+      "aid": "",
+      "name": "Zoo Negara",
+      "text": "Free entry, and free parking for OKU drivers."
+    },
+    {
+      "n": 58,
+      "topic": "life",
+      "agency": "",
+      "aid": "",
+      "name": "Penang Hill train",
+      "text": "Free rides for Malaysians, even in the fast lane."
+    },
+    {
+      "n": 59,
+      "topic": "life",
+      "agency": "",
+      "aid": "",
+      "name": "Accessible public buildings",
+      "text": "Public buildings must have ramps, lifts, wheelchair routes and OKU toilets."
+    },
+    {
+      "n": 60,
+      "topic": "work",
+      "agency": "JPK",
+      "aid": "",
+      "name": "Skills certificates",
+      "text": "Train for a recognised skills certificate at accredited centres."
+    },
+    {
+      "n": 61,
+      "topic": "work",
+      "agency": "JPK",
+      "aid": "",
+      "name": "Certificate from experience",
+      "text": "Get your existing skills certified without full classes."
+    },
+    {
+      "n": 62,
+      "topic": "study",
+      "agency": "JTM",
+      "aid": "",
+      "name": "Paid technical training",
+      "text": "RM300 a month plus free fees, hostel and meals at ADTEC, JMTI or Proton Institute, ages 17 to 35."
+    },
+    {
+      "n": 63,
+      "topic": "work",
+      "agency": "PERKESO",
+      "aid": "",
+      "name": "Job matching",
+      "text": "Register on MYFutureJobs to find work."
+    },
+    {
+      "n": 64,
+      "topic": "work",
+      "agency": "PERKESO",
+      "aid": "",
+      "name": "Job fairs",
+      "text": "Meet employers who are hiring OKU."
+    },
+    {
+      "n": 65,
+      "topic": "work",
+      "agency": "PERKESO",
+      "aid": "",
+      "name": "MySTEP contract jobs",
+      "text": "Contract jobs at MySTEP pay rates."
+    },
+    {
+      "n": 66,
+      "topic": "work",
+      "agency": "PERKESO",
+      "aid": "",
+      "name": "Career Launchpad",
+      "text": "Soft skills, technical training and help finding a job."
+    },
+    {
+      "n": 67,
+      "topic": "work",
+      "agency": "PERKESO",
+      "aid": "",
+      "name": "Return to Work",
+      "text": "Helps injured or ill workers recover and go back to work."
+    },
+    {
+      "n": 68,
+      "topic": "tax",
+      "agency": "LHDN",
+      "aid": "",
+      "name": "Tax benefit for employers",
+      "text": "Employers can claim double deduction when they hire OKU under the programme."
+    },
+    {
+      "n": 69,
+      "topic": "health",
+      "agency": "",
+      "aid": "",
+      "name": "MENTARI and RESTART",
+      "text": "Mental health treatment, recovery and social support in the community."
+    },
+    {
+      "n": 70,
+      "topic": "work",
+      "agency": "PERKESO",
+      "aid": "",
+      "name": "Self-employed protection",
+      "text": "Cover for accidents and work illness. Ask PERKESO about the current subsidy."
+    }
+  ]
+}
